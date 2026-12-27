@@ -28,5 +28,5 @@ I am an AI and Data Science graduate from Amman, Jordan, working with LLM applic
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/toolbox-dark-narrow.svg">
   <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/toolbox-light-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
-  <img src="assets/toolbox-light.svg" alt="Python, C++, FastAPI, OpenAI, LangChain, LangGraph, Transformers, TensorFlow, Keras, Scikit-learn, YOLOv11, OpenCV, Postman, Playwright, Jest, Jira, Claude Code, n8n, Node.js, Docker, Git, GitHub" width="100%">
+  <img src="assets/toolbox-light.svg" alt="Python, OpenAI, LangChain, LangGraph, Transformers, TensorFlow, Keras, Scikit-learn, YOLOv11, OpenCV, Postman, Playwright, Jest, Jira, Claude Code, n8n, Docker, Git, GitHub" width="100%">
 </picture>
